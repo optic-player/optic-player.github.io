@@ -56,9 +56,14 @@ const i18nDict = {
         changelog_fix_seasons_limit: "Fix loading and display issues with 'Seasons Limit' in long series",
         changelog_fix_ui_overflow: "Fix UI overflow issues in some interfaces",
         changelog_fix_progress_report: "Fix playback progress not being reported when going back",
-        changelog_036_item_optimize_ui: "Optimize UI",
-        changelog_036_item_update_mpv: "Update MPV to the latest version",
-        changelog_036_fix_tv_control_bar: "Fix playback control bar not auto-hiding on TV devices"
+        changelog_037_item_optimize_ui: "Optimize UI and performance",
+        changelog_037_item_server_latency: "Add connection latency display and improved error prompts in server configuration",
+        changelog_037_item_tv_remote: "Optimize TV remote navigation and playback controls",
+        changelog_037_item_render_danmaku: "Significantly optimize rendering and danmaku performance",
+        changelog_037_item_playback_mpv_retry: "Improve playback stability, speed up playback startup, and support \"Retry with MPV\" while preserving playback progress",
+        changelog_037_item_secure_storage: "Unify secure storage configuration to improve connection and credential security",
+        changelog_037_item_upgrade_deps: "Upgrade all dependencies to the latest versions",
+        changelog_037_fix_android_track_switch: "Fix track switching issue on Android"
     },
     zh: {
         nav_home: "首页",
@@ -111,9 +116,14 @@ const i18nDict = {
         changelog_fix_seasons_limit: "修复了长剧集中的“季数限制 (Seasons Limit)”加载和显示问题",
         changelog_fix_ui_overflow: "修复了部分界面发生 UI 溢出 (Overflow) 的问题",
         changelog_fix_progress_report: "修复了后退时播放进度不上报的问题",
-        changelog_036_item_optimize_ui: "优化UI",
-        changelog_036_item_update_mpv: "更新MPV到最新版",
-        changelog_036_fix_tv_control_bar: "修复播放页控制栏在TV端不自动隐藏的问题"
+        changelog_037_item_optimize_ui: "优化UI及其性能",
+        changelog_037_item_server_latency: "服务器配置支持连接延迟显示及更完善的错误提示",
+        changelog_037_item_tv_remote: "优化 TV 端遥控器导航与播放控制",
+        changelog_037_item_render_danmaku: "大幅优化渲染与弹幕性能",
+        changelog_037_item_playback_mpv_retry: "优化播放稳定性、加速起播、支持“使用 MPV 重试”并保留原进度",
+        changelog_037_item_secure_storage: "统一安全存储配置，提升连接与凭据安全性",
+        changelog_037_item_upgrade_deps: "升级所有依赖到最新版",
+        changelog_037_fix_android_track_switch: "修复 Android 切轨问题"
     }
 };
 
